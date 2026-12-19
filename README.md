@@ -57,32 +57,24 @@ just a cooperative one.
 
 ## Running it yourself
 
-1. Install dependencies:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-2. Set your Gemini API key as an environment variable (never hardcode it in
+1. Set your Gemini API key as an environment variable (never hardcode it in
    the source file):
 
    ```bash
    export GEMINI_API_KEY="your-api-key-here"
    ```
 
-3. Run the prototype:
+2. Run the prototype:
 
    ```bash
-   python chatbot_prototype.py
+   python gemini_bot_prototype.py
    ```
 
    This runs the built-in adversarial test query by default. To try your own
    query, import `run_chatbot_prototype` and call it with a different string,
-   or edit `SAMPLE_ADVERSARIAL_QUERY` in the script.
+   or edit `sample_customer_query` in the script.
 
-> **Note:** update the model name in `chatbot_prototype.py` (currently
-> `gemini-3.8-flash`) if your API key has access to a different Gemini model
-> version.
+> **Note:** Set `GEMINI_MODEL` in your environment (defaults to `gemini-2.5-flash`) if you want to switch Gemini versions without editing `gemini_bot_prototype.py`.
 
 ## What I'd extend next
 
